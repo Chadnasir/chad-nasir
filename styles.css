@@ -371,3 +371,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
   body::after{display:none}
   body.js .hero .eyebrow,body.js .meta-head,body.js .giant-mark{opacity:1;transform:none;scale:1}
 }
+
+/* ---------- profile photo, image labels, license line ---------- */
+.profile-head{display:flex;justify-content:space-between;align-items:flex-end;gap:3rem;margin-bottom:4rem}
+.profile-head .profile-role{margin-bottom:0}
+.profile-photo{width:min(300px,26vw);height:auto;aspect-ratio:1;object-fit:cover;flex:none}
+.deal-media{position:relative}
+.deal.open .deal-media::after{
+  content:"Illustration, not a photo of this place";position:absolute;left:1rem;top:1rem;
+  background:var(--ink);color:var(--paper);padding:.5rem .8rem;
+  font-family:var(--mono);font-size:11px;letter-spacing:.04em;
+}
+.contact-links{flex-wrap:wrap;row-gap:1rem}
+.contact-links a{white-space:nowrap}
+.license-line{padding:0 2rem 1.6rem;font-size:13px;line-height:1.55;color:var(--muted);max-width:92ch}
+@media (max-width:900px){
+  .profile-head{flex-direction:column;align-items:flex-start;gap:2rem;margin-bottom:3rem}
+  .profile-photo{width:60vw;max-width:300px}
+  .license-line{padding:0 1.2rem 1.4rem}
+}
